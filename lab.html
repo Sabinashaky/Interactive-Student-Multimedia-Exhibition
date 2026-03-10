@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Multimedia Exhibition 2026</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background: linear-gradient(120deg,#2c5364,#203a43,#0f2027);
+color:white;
+text-align:center;
+}
+
+.section{
+display:none;
+padding:60px;
+}
+
+#home{
+display:block;
+}
+
+h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+p{
+opacity:0.8;
+}
+
+.btn{
+background:#5f7f8f;
+border:none;
+padding:15px 25px;
+margin:10px;
+border-radius:10px;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+.btn:hover{
+background:#7ea3b5;
+}
+
+.gallery img{
+width:150px;
+height:100px;
+margin:10px;
+border-radius:10px;
+}
+
+.video{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+iframe{
+border-radius:10px;
+}
+
+.box{
+background:rgba(0,0,0,0.3);
+padding:20px;
+border-radius:15px;
+width:60%;
+margin:auto;
+text-align:left;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- 1st Frame -->
+<div id="home" class="section">
+
+<h1>Student Multimedia Exhibition<br>2026</h1>
+
+<p>Explore creative works from our talented students • Touch to begin</p>
+
+<button class="btn" onclick="show('gallery')">Project Images Gallery</button>
+<button class="btn" onclick="show('videos')">Video Showcase</button>
+<button class="btn" onclick="show('details')">Project Descriptions</button>
+
+</div>
+
+
+<!-- 2nd Frame -->
+<div id="gallery" class="section">
+
+<h1>Student Artwork Gallery</h1>
+
+<div class="gallery">
+
+<img src="https://picsum.photos/200/120?1">
+<img src="https://picsum.photos/200/120?2">
+<img src="https://picsum.photos/200/120?3">
+<img src="https://picsum.photos/200/120?4">
+<img src="https://picsum.photos/200/120?5">
+
+</div>
+
+<br>
+
+<button class="btn" onclick="show('home')">Back to Main Menu</button>
+
+</div>
+
+<!-- 3rd Frame -->
+<div id="videos" class="section">
+
+<h1>Student Video Projects</h1>
+
+<div class="video">
+
+<iframe width="300" height="180"
+src="https://www.youtube.com/embed/tgbNymZ7vqY">
+</iframe>
+
+<iframe width="300" height="180"
+src="https://www.youtube.com/embed/HJFhqrevVpM">
+</iframe>
+
+</div>
+
+</div>
+
+<br>
+
+<button class="btn" onclick="show('home')">Back to Main Menu</button>
+
+</div>
+
+
+<!-- 4th Frame -->
+<div id="details" class="section">
+
+<h1>Project Details & Reflections</h1>
+
+<div class="box">
+
+1. “Steve Cuts Mobile World” – Short Animation Demo  
+<br><br>
+2. “The Lost Key of Istanbul” – Stop Motion Story  
+<br><br>
+3. “Happy Saraswati Puja” – Digital Artwork  
+<br><br>
+4. “Stranger Things Fan Art” – Illustration Project  
+<br><br>
+5. “AP Group Logo” – Graphic Design  
+<br><br>
+6. “Annual Sporting Events Poster” – Poster Design  
+<br><br>
+7. “Happy Shree Panchami” – Digital Art  
+
+</div>
+
+<br>
+
+<button class="btn" onclick="show('home')">Back to Main Menu</button>
+
+</div>
+
+
+<script>
+
+function show(section){
+
+let pages=document.querySelectorAll(".section");
+
+pages.forEach(function(p){
+p.style.display="none";
+});
+
+document.getElementById(section).style.display="block";
+
+}
+
+</script>
+
+</body>
+</html>
